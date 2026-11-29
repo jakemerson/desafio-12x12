@@ -4,7 +4,7 @@
 > Criado e mantido por **[@jakemerson](https://github.com/jakemerson)**.
 
 [![GitHub Pages](https://img.shields.io/badge/Vitrine-Online-6366f1?style=for-the-badge&logo=github)](https://jakemerson.github.io/desafio-12x12/)
-[![Progresso](https://img.shields.io/badge/Progresso-5%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
+[![Progresso](https://img.shields.io/badge/Progresso-6%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
 
 ---
 
@@ -26,7 +26,7 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 | **03** | **ZapFlow** | Conversor AST de Zaps (.zip/.json) para Workflows n8n, transpilador de expressões, simulador de ROI real e Deploy 1-Click Railway | React 19, TypeScript, Tailwind v4, Vite | 24/10/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/zapflow/) • [Repo](https://github.com/jakemerson/zapflow) • [Deploy](https://railway.com/deploy/n8n-main-worker?referralCode=mdYrO9) |
 | **04** | **CipherClip** | Gerenciador de área de transferência criptografado (AES-256-GCM), integração com macOS Keychain (safeStorage), atalho global Cmd+Shift+V e filtro anti-senhas | React 19, TypeScript, Tailwind v4, Electron | 25/10/2026 | 🚀 Lançado | [Landing Page](./cipherclip/) • [Repo](https://github.com/jakemerson/cipherclip) (Privado) |
 | **05** | **Rumo** | Bússola para encontrar a direção de Jerusalém, Meca ou Vaticano ao orar, com cálculos feitos no aparelho | React 19, TypeScript, Tailwind v4, Vite | 28/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/rumo/) • [Arquivos do site](./rumo/) |
-| **06** | *A Definir* | Projeto 6 | - | - | ⏳ Em breve | - |
+| **06** | **Só o Meu** | Rateio de conta por item com cálculo em centavos e resumo para WhatsApp | React 19, TypeScript, Tailwind v4, Vite | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/so-o-meu/) • [Arquivos do site](./so-o-meu/) |
 | **07** | *A Definir* | Projeto 7 | - | - | ⏳ Em breve | - |
 | **08** | *A Definir* | Projeto 8 | - | - | ⏳ Em breve | - |
 | **09** | *A Definir* | Projeto 9 | - | - | ⏳ Em breve | - |
