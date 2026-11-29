@@ -4,7 +4,7 @@
 > Criado e mantido por **[@jakemerson](https://github.com/jakemerson)**.
 
 [![GitHub Pages](https://img.shields.io/badge/Vitrine-Online-6366f1?style=for-the-badge&logo=github)](https://jakemerson.github.io/desafio-12x12/)
-[![Progresso](https://img.shields.io/badge/Progresso-7%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
+[![Progresso](https://img.shields.io/badge/Progresso-8%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
 
 ---
 
@@ -28,7 +28,7 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 | **05** | **Rumo** | Bússola para encontrar a direção de Jerusalém, Meca ou Vaticano ao orar, com cálculos feitos no aparelho | React 19, TypeScript, Tailwind v4, Vite | 28/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/rumo/) • [Arquivos do site](./rumo/) |
 | **06** | **Só o Meu** | Rateio de conta por item com cálculo em centavos e resumo para WhatsApp | React 19, TypeScript, Tailwind v4, Vite | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/so-o-meu/) • [Arquivos do site](./so-o-meu/) |
 | **07** | **Cabe no Limite** | Conversor local entre JPG, PNG e WebP com limite opcional em KB ou MB | React 19, TypeScript, Tailwind v4, Canvas | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/cabe-no-limite/) • [Repo](https://github.com/jakemerson/cabe-no-limite) |
-| **08** | *A Definir* | Projeto 8 | - | - | ⏳ Em breve | - |
+| **08** | **À Vista ou Parcelado** | Comparador local de pagamento à vista com desconto contra parcelamento no cartão com CDI, IOF, IR regressivo e cashback | React 19, TypeScript, Tailwind v4, Vite | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/a-vista-ou-parcelado/) • [Repo](https://github.com/jakemerson/a-vista-ou-parcelado) |
 | **09** | *A Definir* | Projeto 9 | - | - | ⏳ Em breve | - |
 | **10** | *A Definir* | Projeto 10 | - | - | ⏳ Em breve | - |
 | **11** | *A Definir* | Projeto 11 | - | - | ⏳ Em breve | - |
