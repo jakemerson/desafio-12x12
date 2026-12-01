@@ -4,7 +4,7 @@
 > Criado e mantido por **[@jakemerson](https://github.com/jakemerson)**.
 
 [![GitHub Pages](https://img.shields.io/badge/Vitrine-Online-6366f1?style=for-the-badge&logo=github)](https://jakemerson.github.io/desafio-12x12/)
-[![Progresso](https://img.shields.io/badge/Progresso-9%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
+[![Progresso](https://img.shields.io/badge/Progresso-10%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
 
 ---
 
@@ -30,7 +30,7 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 | **07** | **Cabe no Limite** | Conversor local entre JPG, PNG e WebP com limite opcional em KB ou MB | React 19, TypeScript, Tailwind v4, Canvas | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/cabe-no-limite/) • [Repo](https://github.com/jakemerson/cabe-no-limite) |
 | **08** | **À Vista ou Parcelado** | Comparador local de pagamento à vista com desconto contra parcelamento no cartão com CDI, IOF, IR regressivo e cashback | React 19, TypeScript, Tailwind v4, Vite | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/a-vista-ou-parcelado/) • [Repo](https://github.com/jakemerson/a-vista-ou-parcelado) |
 | **09** | **Fecha Visita** | Relatórios de manutenção de ar-condicionado com checklist, fotos de antes e depois e PDF com a marca do técnico | React 19, TypeScript, Tailwind v4, jsPDF | 01/12/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/fecha-visita/) • [Repo](https://github.com/jakemerson/fecha-visita) |
-| **10** | *A Definir* | Projeto 10 | - | - | ⏳ Em breve | - |
+| **10** | **Pedido Certo** | Cardápio por link com preços opcionais e pedido pronto para enviar pelo WhatsApp | React 19, TypeScript, Tailwind v4, Vite | 01/12/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/pedido-certo/) • [Repo](https://github.com/jakemerson/pedido-certo) |
 | **11** | *A Definir* | Projeto 11 | - | - | ⏳ Em breve | - |
 | **12** | *A Definir* | Projeto 12 | - | - | ⏳ Em breve | - |
 
