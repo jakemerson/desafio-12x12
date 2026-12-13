@@ -73,15 +73,19 @@
     #projetos, #jogos { scroll-margin-top: 8rem; }
     #jogos:not(:target), #jogos:target + #projetos { display: none; }
     .game-cover {
+      --art: url('./jogos/mesa-de-evidencias/office.webp');
       background: linear-gradient(90deg, #060e10 0%, rgba(6,14,16,.94) 32%, rgba(6,14,16,.68) 47%, transparent 68%),
-                  url('./jogos/mesa-de-evidencias/office.webp') right center/cover;
+                  var(--art) right center/cover;
+    }
+    .game-cover.workshop {
+      --art: url('./jogos/conserta-ai/oficina.webp');
     }
     @media (max-width: 767px) {
       .showcase-nav { order: 3; width: 100%; gap: 0; }
       .showcase-nav a { flex: 1; }
       .game-cover {
         background: linear-gradient(0deg, #060e10 0%, #060e10 calc(100% - 54vw), transparent calc(100% - 28vw)),
-                    url('./jogos/mesa-de-evidencias/office.webp') right top/115% auto no-repeat;
+                    var(--art) right top/115% auto no-repeat;
         padding-top: 50vw;
       }
     }
@@ -138,6 +142,24 @@
               <li class="flex items-center gap-2"><i data-lucide="save" aria-hidden="true" class="w-4 h-4"></i>Progresso local</li>
             </ul>
             <a href="./jogos/mesa-de-evidencias/" class="mt-5 md:mt-8 inline-flex items-center gap-3 bg-amber-200 hover:bg-amber-100 text-slate-950 font-bold px-6 py-3 rounded-lg transition-colors">
+              <i data-lucide="play" aria-hidden="true" class="w-5 h-5"></i>Jogar agora
+            </a>
+          </div>
+        </article>
+        <article class="game-cover workshop rounded-2xl overflow-hidden border border-slate-700">
+          <div class="p-6 sm:p-10 lg:p-16 md:w-3/5 lg:w-1/2">
+            <p class="font-mono text-sm tracking-widest text-amber-200">VILA DAS FLORES · 1996</p>
+            <h2 class="mt-3 text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Conserta Aí!</h2>
+            <p class="mt-4 text-base md:text-lg text-slate-100 leading-relaxed">
+              Faltam seis tardes para a quermesse. Ouça os vizinhos, teste os aparelhos e descubra
+              quais peças trocar para a festa acontecer.
+            </p>
+            <ul class="flex flex-wrap gap-x-5 gap-y-2 mt-4 md:mt-6 text-sm font-medium text-slate-200">
+              <li class="flex items-center gap-2"><i data-lucide="wrench" aria-hidden="true" class="w-4 h-4"></i>Diagnóstico</li>
+              <li class="flex items-center gap-2"><i data-lucide="circuit-board" aria-hidden="true" class="w-4 h-4"></i>24 consertos</li>
+              <li class="flex items-center gap-2"><i data-lucide="save" aria-hidden="true" class="w-4 h-4"></i>Progresso local</li>
+            </ul>
+            <a href="./jogos/conserta-ai/" aria-label="Jogar agora — Conserta Aí!" class="mt-5 md:mt-8 inline-flex items-center gap-3 bg-amber-200 hover:bg-amber-100 text-slate-950 font-bold px-6 py-3 rounded-lg transition-colors">
               <i data-lucide="play" aria-hidden="true" class="w-5 h-5"></i>Jogar agora
             </a>
           </div>

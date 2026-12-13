@@ -45,9 +45,10 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 
 Coleção independente da contagem do desafio. Os jogos rodam no navegador.
 
-| Jogo | Gênero | O que investigar | Acesso |
+| Jogo | Gênero | Desafio | Acesso |
 | :--- | :--- | :--- | :--- |
 | **Mesa de Evidências** | Lógica e dedução | Em Santa Bruma, cruze documentos, mapas e fotografias para resolver oito casos interligados. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/mesa-de-evidencias/) |
+| **Conserta Aí!** | Diagnóstico e reparo | Teste aparelhos, escolha as peças e reconecte placas em 24 consertos antes da quermesse da Vila das Flores. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/conserta-ai/) |
 
 ---
 
