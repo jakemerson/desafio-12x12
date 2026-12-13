@@ -41,6 +41,16 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 
 ---
 
+## 🎮 [Jogos](https://jakemerson.github.io/desafio-12x12/#jogos)
+
+Coleção independente da contagem do desafio. Os jogos rodam no navegador.
+
+| Jogo | Gênero | O que investigar | Acesso |
+| :--- | :--- | :--- | :--- |
+| **Mesa de Evidências** | Lógica e dedução | Em Santa Bruma, cruze documentos, mapas e fotografias para resolver oito casos interligados. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/mesa-de-evidencias/) |
+
+---
+
 ## ⚡ Princípios do Desafio
 
 1. **Ship Fast:** O produto precisa estar no ar em 7 dias. Sem overengineering desnecessário.
