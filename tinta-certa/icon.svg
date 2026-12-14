@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tinta Certa">
+  <rect width="64" height="64" rx="14" fill="#a63d1e"/>
+  <g fill="none" stroke="#fff3ea" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="15" y="14" width="24" height="11" rx="3"/>
+    <path d="M39 19h7v9H31"/>
+    <path d="M31 28v7a4 4 0 0 0 4 4h4l3 11h-9l-3-11"/>
+  </g>
+  <circle cx="47" cy="49" r="3" fill="#ffb59b"/>
+</svg>
