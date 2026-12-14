@@ -4,7 +4,7 @@
 > Criado e mantido por **[@jakemerson](https://github.com/jakemerson)**.
 
 [![GitHub Pages](https://img.shields.io/badge/Vitrine-Online-6366f1?style=for-the-badge&logo=github)](https://jakemerson.github.io/desafio-12x12/)
-[![Progresso](https://img.shields.io/badge/Progresso-10%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
+[![Progresso](https://img.shields.io/badge/Progresso-11%20de%2012-emerald?style=for-the-badge)](https://jakemerson.github.io/desafio-12x12/)
 
 ---
 
@@ -31,7 +31,7 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 | **08** | **À Vista ou Parcelado** | Comparador local de pagamento à vista com desconto contra parcelamento no cartão com CDI, IOF, IR regressivo e cashback | React 19, TypeScript, Tailwind v4, Vite | 29/11/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/a-vista-ou-parcelado/) • [Repo](https://github.com/jakemerson/a-vista-ou-parcelado) |
 | **09** | **Fecha Visita** | Relatórios de manutenção de ar-condicionado com checklist, fotos de antes e depois e PDF com a marca do técnico | React 19, TypeScript, Tailwind v4, jsPDF | 01/12/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/fecha-visita/) • [Repo](https://github.com/jakemerson/fecha-visita) |
 | **10** | **Pedido Certo** | Cardápio por link com preços opcionais e pedido pronto para enviar pelo WhatsApp | React 19, TypeScript, Tailwind v4, Vite | 01/12/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/pedido-certo/) • [Repo](https://github.com/jakemerson/pedido-certo) |
-| **11** | *A Definir* | Projeto 11 | - | - | ⏳ Em breve | - |
+| **11** | **Vale a Corrida** | Calculadora de oferta para motorista de app: lucro real, R$/km, R$/h, tarifa de equilíbrio, histórico e meta do dia, com dados no aparelho | React 19, TypeScript, Vite, CSS | 13/12/2026 | 🚀 Lançado | [Demo](https://jakemerson.github.io/desafio-12x12/vale-a-corrida/) • [Repo](https://github.com/jakemerson/vale-a-corrida) |
 | **12** | *A Definir* | Projeto 12 | - | - | ⏳ Em breve | - |
 
 ### ⚡ Projetos em Andamento (Sem numeração de semana fixa)
