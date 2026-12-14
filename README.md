@@ -47,6 +47,7 @@ Coleção independente da contagem do desafio. Os jogos rodam no navegador.
 
 | Jogo | Gênero | Desafio | Acesso |
 | :--- | :--- | :--- | :--- |
+| **Briga Brasil** | Luta arcade | Escolha um dos 30 lutadores inspirados em memes brasileiros e enfrente a CPU em 12 arenas. Inclui treino, luta rápida e campanha de oito duelos. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/briga-brasil/) |
 | **Encantaria** | Cartas e estratégia | Combine os poderes de 12 lendas brasileiras em duelos de seis rodadas ou em uma campanha solo de três capítulos. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/encantaria/) |
 | **Mesa de Evidências** | Lógica e dedução | Em Santa Bruma, cruze documentos, mapas e fotografias para resolver oito casos interligados. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/mesa-de-evidencias/) |
 | **Conserta Aí!** | Diagnóstico e reparo | Teste aparelhos, escolha as peças e reconecte placas em 24 consertos antes da quermesse da Vila das Flores. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/conserta-ai/) |

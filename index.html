@@ -77,6 +77,34 @@
       background: linear-gradient(90deg, #060e10 0%, rgba(6,14,16,.94) 32%, rgba(6,14,16,.68) 47%, transparent 68%),
                   var(--art) right center/cover;
     }
+    .game-cover.briga {
+      position: relative;
+      isolation: isolate;
+      background: #0d1231;
+    }
+    .briga-arena {
+      position: absolute;
+      z-index: -1;
+      inset: 0 0 0 31%;
+      background: linear-gradient(90deg,#0d1231 0%,rgba(13,18,49,.92) 16%,transparent 43%),
+                  url('./jogos/briga-brasil/arenas0.webp') left top/200% 200%;
+    }
+    .briga-arena::before, .briga-arena::after {
+      content: "";
+      position: absolute;
+      width: 38%;
+      bottom: 12%;
+      aspect-ratio: 1;
+      background: url('./jogos/briga-brasil/sheet0.webp') 40% 33.33333%/600% 400%;
+      filter: drop-shadow(0 6px 2px rgba(13,18,49,.4));
+    }
+    .briga-arena::before { left: 30%; }
+    .briga-arena::after {
+      background-image: url('./jogos/briga-brasil/sheet3.webp');
+      background-position-x: 100%;
+      right: 1%;
+      transform: scaleX(-1);
+    }
     .game-cover.workshop {
       --art: url('./jogos/conserta-ai/oficina.webp');
     }
@@ -92,6 +120,10 @@
       pointer-events: none;
     }
     @media (min-width: 768px) and (max-width: 1023px) {
+      .briga-arena {
+        background-image: linear-gradient(90deg,#0d1231 0%,rgba(13,18,49,.92) 23%,rgba(13,18,49,.8) 34%,transparent 49%),
+                          url('./jogos/briga-brasil/arenas0.webp');
+      }
       .game-cover.encantaria::after { left: 58%; }
     }
     @media (max-width: 767px) {
@@ -102,6 +134,14 @@
                     var(--art) right top/115% auto no-repeat;
         padding-top: 50vw;
       }
+      .briga-arena {
+        inset: 0 0 auto;
+        aspect-ratio: 16/9;
+        background-image: linear-gradient(0deg,#0d1231,transparent 26%),
+                          url('./jogos/briga-brasil/arenas0.webp');
+      }
+      .briga-arena::before, .briga-arena::after { width: 46%; right: 6%; bottom: 15%; }
+      .briga-arena::before { left: 6%; }
       .game-cover.encantaria::after { inset: 1rem 4% auto; height: 48vw; }
     }
     @media (prefers-reduced-motion: reduce) { html.scroll-smooth { scroll-behavior: auto; } }
@@ -143,6 +183,25 @@
       <p class="mt-2 mb-5 md:mb-8 text-base md:text-lg text-slate-300">Jogue direto no navegador.</p>
 
       <div class="grid gap-8">
+        <article class="game-cover briga rounded-2xl overflow-hidden border border-slate-700">
+          <div class="briga-arena" aria-hidden="true"></div>
+          <div class="p-6 sm:p-10 lg:p-16 md:w-3/5 lg:w-1/2">
+            <p class="font-mono text-sm tracking-widest text-amber-200">A BATALHA DOS MEMES</p>
+            <h2 class="mt-3 text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Briga Brasil</h2>
+            <p class="mt-4 text-base md:text-lg text-slate-100 leading-relaxed">
+              Caramelo contra Calabreso em Copacabana? Escolha entre 30 lutadores inspirados nos memes do Brasil
+              e enfrente a CPU em uma luta rápida ou numa campanha de oito duelos.
+            </p>
+            <ul class="flex flex-wrap gap-x-5 gap-y-2 mt-4 md:mt-6 text-sm font-medium text-slate-200">
+              <li class="flex items-center gap-2"><i data-lucide="gamepad-2" aria-hidden="true" class="w-4 h-4"></i>Luta arcade</li>
+              <li class="flex items-center gap-2"><i data-lucide="map" aria-hidden="true" class="w-4 h-4"></i>12 arenas</li>
+              <li class="flex items-center gap-2"><i data-lucide="target" aria-hidden="true" class="w-4 h-4"></i>Modo treino</li>
+            </ul>
+            <a href="./jogos/briga-brasil/" aria-label="Jogar agora — Briga Brasil" class="mt-5 md:mt-8 inline-flex items-center gap-3 bg-amber-200 hover:bg-amber-100 text-slate-950 font-bold px-6 py-3 rounded-lg transition-colors">
+              <i data-lucide="play" aria-hidden="true" class="w-5 h-5"></i>Jogar agora
+            </a>
+          </div>
+        </article>
         <article class="game-cover encantaria rounded-2xl overflow-hidden border border-slate-700">
           <div class="p-6 sm:p-10 lg:p-16 md:w-3/5 lg:w-1/2">
             <p class="font-mono text-sm tracking-widest text-amber-200">LENDAS DO BRASIL</p>
