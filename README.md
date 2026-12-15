@@ -41,6 +41,7 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 
 ### 🧰 Ferramentas Extras (fora da contagem das 12 semanas)
 - **Gorjeta Justa:** Rateio de gorjeta para bares e restaurantes por função e horas trabalhadas, com retenção de encargos, histórico e recibo em PDF • [Demo](https://jakemerson.github.io/desafio-12x12/gorjeta-justa/) • [Repo](https://github.com/jakemerson/gorjeta-justa)
+- **Prumo:** Custo de obra simples para equipes de 1 a 10 técnicos: orçamento, custo real, nível de lucro, hora justa e orçamento em A4/WhatsApp • [Demo](https://jakemerson.github.io/desafio-12x12/prumo/) • [Repo](https://github.com/jakemerson/prumo)
 
 ---
 

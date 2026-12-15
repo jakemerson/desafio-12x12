@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Prumo é o custo de obra simples para equipes de 1 a 10 técnicos: monte o orçamento, lance horas e materiais e veja a margem real de cada serviço."
+    />
+    <meta name="theme-color" content="#edf0f2" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>Prumo — custo de obra simples para quem vive de mão na massa</title>
+    <script>
+      try {
+        var saved = localStorage.getItem('prumo:theme')
+        var theme = saved === 'light' || saved === 'dark' ? saved : null
+        if (!theme) {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.dataset.theme = theme
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light'
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-OaETC1nk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cnejn1ca.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
