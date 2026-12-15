@@ -39,6 +39,9 @@ Cada projeto deve resolver uma dor real, ser utilizável por pessoas reais, ter 
 - **RótuloLimpo:** Auditor mobile de rótulos com OCR, base dupla de 150+ alérgenos/INCI/INS, semáforo gigante, áudio WAV PCM e Taptic Engine • [Repo](https://github.com/jakemerson/desafio-12x12/tree/main/06-alergia-alimentar-scanner)
 - **FireBR:** Simulador de cenários de independência financeira com Monte Carlo, projeções e teste de crises • [Prévia](https://jakemerson.github.io/firebr/) • [Repo](https://github.com/jakemerson/firebr)
 
+### 🧰 Ferramentas Extras (fora da contagem das 12 semanas)
+- **Gorjeta Justa:** Rateio de gorjeta para bares e restaurantes por função e horas trabalhadas, com retenção de encargos, histórico e recibo em PDF • [Demo](https://jakemerson.github.io/desafio-12x12/gorjeta-justa/) • [Repo](https://github.com/jakemerson/gorjeta-justa)
+
 ---
 
 ## 🎮 [Jogos](https://jakemerson.github.io/desafio-12x12/#jogos)
