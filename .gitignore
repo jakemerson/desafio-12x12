@@ -2,3 +2,16 @@ node_modules/
 .DS_Store
 dist/
 *.local
+
+# Configurações locais e credenciais
+/.agents/mcp_config.json
+/.mcp.json
+/.vscode/mcp.json
+mcp_config.json
+.mcp.json
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

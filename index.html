@@ -77,6 +77,21 @@
       background: linear-gradient(90deg, #060e10 0%, rgba(6,14,16,.94) 32%, rgba(6,14,16,.68) 47%, transparent 68%),
                   var(--art) right center/cover;
     }
+    .game-cover.sinal {
+      --art: url('./jogos/sinal-fechado/avenida.webp');
+    }
+    @media (min-width: 768px) {
+      .game-cover.sinal {
+        background: linear-gradient(90deg, #19132c 0%, #19132c 29%, rgba(25,19,44,.93) 41%, transparent 67%),
+                    var(--art) right center/max(72%, 58rem) auto no-repeat, #19132c;
+      }
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .game-cover.sinal {
+        background: linear-gradient(90deg, #19132c 0%, rgba(25,19,44,.94) 40%, rgba(25,19,44,.83) 54%, transparent 79%),
+                    var(--art) right center/cover;
+      }
+    }
     .game-cover.briga {
       position: relative;
       isolation: isolate;
@@ -183,6 +198,24 @@
       <p class="mt-2 mb-5 md:mb-8 text-base md:text-lg text-slate-300">Jogue direto no navegador.</p>
 
       <div class="grid gap-8">
+        <article class="game-cover sinal rounded-2xl overflow-hidden border border-slate-700">
+          <div class="p-6 sm:p-10 lg:p-16 md:w-3/5 lg:w-1/2">
+            <p class="font-mono text-sm tracking-widest text-amber-200">PUZZLE DE TRÂNSITO</p>
+            <h2 class="mt-3 text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Sinal Fechado</h2>
+            <p class="mt-4 text-base md:text-lg text-slate-100 leading-relaxed">
+              O ônibus está atrasado e a calçada está lotada. Quem passa primeiro? Controle os semáforos
+              e descubra como liberar cada cruzamento com o menor número de jogadas.
+            </p>
+            <ul class="flex flex-wrap gap-x-5 gap-y-2 mt-4 md:mt-6 text-sm font-medium text-slate-200">
+              <li class="flex items-center gap-2"><i data-lucide="gamepad-2" aria-hidden="true" class="w-4 h-4"></i>18 fases</li>
+              <li class="flex items-center gap-2"><i data-lucide="map" aria-hidden="true" class="w-4 h-4"></i>3 bairros</li>
+              <li class="flex items-center gap-2"><i data-lucide="star" aria-hidden="true" class="w-4 h-4"></i>54 estrelas</li>
+            </ul>
+            <a href="./jogos/sinal-fechado/" aria-label="Jogar agora — Sinal Fechado" class="mt-5 md:mt-8 inline-flex items-center gap-3 bg-amber-200 hover:bg-amber-100 text-slate-950 font-bold px-6 py-3 rounded-lg transition-colors">
+              <i data-lucide="play" aria-hidden="true" class="w-5 h-5"></i>Jogar agora
+            </a>
+          </div>
+        </article>
         <article class="game-cover briga rounded-2xl overflow-hidden border border-slate-700">
           <div class="briga-arena" aria-hidden="true"></div>
           <div class="p-6 sm:p-10 lg:p-16 md:w-3/5 lg:w-1/2">

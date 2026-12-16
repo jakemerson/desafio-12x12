@@ -51,6 +51,7 @@ Coleção independente da contagem do desafio. Os jogos rodam no navegador.
 
 | Jogo | Gênero | Desafio | Acesso |
 | :--- | :--- | :--- | :--- |
+| **Sinal Fechado** | Puzzle de trânsito | Controle os semáforos em 18 fases. Evite filas, dê passagem aos ônibus e abra a faixa para os pedestres. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/sinal-fechado/) |
 | **Briga Brasil** | Luta arcade | Escolha um dos 30 lutadores inspirados em memes brasileiros e enfrente a CPU em 12 arenas. Inclui treino, luta rápida, campanha de oito duelos, prévias de memes para 28 lutadores e trilhas de combate. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/briga-brasil/) |
 | **Encantaria** | Cartas e estratégia | Monte um baralho com 12 das 24 cartas, combine líder e apoio e explore os bônus de seis cenários sorteados em batalhas animadas. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/encantaria/) |
 | **Mesa de Evidências** | Lógica e dedução | Em Santa Bruma, cruze documentos, mapas e fotografias para resolver oito casos interligados. | [Jogar](https://jakemerson.github.io/desafio-12x12/jogos/mesa-de-evidencias/) |
